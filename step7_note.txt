@@ -1,0 +1,1 @@
+Note (step 7): the error happened while Python was building the tuple, before evaluate() was called, because it computes 1/0 to put the value in the tuple. Python’s own “True or (...)” would not fail: or stops as soon as the left side is True. A function always receives its arguments already evaluated, so my evaluator cannot short-circuit.
